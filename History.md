@@ -1,6 +1,5 @@
 # History Of Cities And City Planning
-
-## By Cliff Ellis
+_By Cliff Ellis_
 
 ## Introduction
 
