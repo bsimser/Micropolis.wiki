@@ -2,4 +2,5 @@
 
 * [[Roadmap|RoadMap]]
 * [[Plan for development|ThePlan]]
+* [[Credits]]
 
