@@ -1,5 +1,5 @@
 # Welcome to the Micropolis for Unity Wiki
 
-* [Roadmap|RoadMap]
-* [Plan for development|ThePlan]
+* [[Roadmap|RoadMap]]
+* [[Plan for development|ThePlan]]
 
