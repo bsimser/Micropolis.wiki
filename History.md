@@ -1,8 +1,8 @@
-# History Of Cities And City Planning #
+# History Of Cities And City Planning
 
-# By Cliff Ellis #
+## By Cliff Ellis
 
-## Introduction ##
+## Introduction
 
 The building of cities has a long and complex history. Although city
 planning as an organized profession has existed for less than a
