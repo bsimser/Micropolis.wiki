@@ -1,23 +1,29 @@
 # Plan for developing Micropolis for Unity
 
-First, get all C++ code from the original MicropolisCore rewritten in C# and hooked up in Unity with a basic display, ability to load or generate a city, and navigate around with the mouse/keyboard.
+First, get all C++ code from the original MicropolisCore rewritten in C# and hooked up in Unity with the following features:
+* Basic display (using Unity's TileMap engine and built-in Sprites)
+* Ability to load a saved city (from the original "cities" folder)
+* Generate a random city
+* Navigate around the view with the mouse/keyboard (pan, zoom)
 
 **TODO**
+After the initial code is all brought over here's the plan for transforming the code into something more manageable. The original C++ code was good but a) lives in a single giant Micropolis class and b) has a lot of funky stuff that's C++ language specific. So now with a working version of the code time to get to work.
 
-* Review C# code and fill in gaps from original TCL/Tk C code that were missing in the C++ code
-* Better UI in Unity (look at SimCity 4/5, City:Skylines, etc. for inspiration)
-* Pie menus for build tools (see https://www.youtube.com/watch?v=WzQdc2rAdZc)
-* Startup scene (or panel) for choosing scenario, loading old city, or generating city
+* Review the C# code and fill in gaps from original TCL/Tk C code that were missing in the C++ code
+* Create a better UI in Unity (look at SimCity 4/5, City:Skylines, etc. for inspiration)
+* Add Pie menus for build tools (see https://www.youtube.com/watch?v=WzQdc2rAdZc)
+* Startup scene (or panel) for choosing scenario, loading old city, or generating city (same as the Micropolis X11 splash window)
 
 **Short(ish) term plans**
 
-* Cleanup code and get rid of redundant or dead code
+* Cleanup code and get rid of redundant or dead code.
 * Rename functions and variables (currently uses Camel case based on the original code, prefer to use Pascal case)
 * Public/private fixups. Internal variables and public and most methods should be marked as private.
 * Splitting of the Micropolis "GOD" class. Current build uses a single class for everything, figure out what makes sense (for example put all traffic functions in a class called Traffic) and call everything from a Micropolis class that represents the core engine.
 
 **Long term plan for Micropolis Unity**
 
+* Get rid of all those damn SHORTS! This is 2018, change everything to an int (and maybe a long if really needed) and get rid of all the damn casts in the code. They're just plain ugly.
 * Internationalization (look for volunteers to do translations)
 * Extended graphics packs (go beyond the original set offered)
 * Documentation and ideas (full documentation on building, modifying, and using the system) based on the following:
