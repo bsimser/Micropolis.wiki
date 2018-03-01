@@ -1,6 +1,8 @@
 # Plan for developing Micropolis for Unity
 
-First, get all C++ code from the original MicropolisCore rewritten in C# and hooked up in Unity with the following features:
+This page outlines the plan for development ideas for the main Micropolis codebase and lists features, resources, and changes that are in progress or planned.
+
+First order of business is to get all C++ code from the original MicropolisCore rewritten in C# and hooked up in Unity with the following features:
 * Basic display (using Unity's TileMap engine and built-in Sprites)
 * Ability to load a saved city (from the original "cities" folder)
 * Generate a random city
