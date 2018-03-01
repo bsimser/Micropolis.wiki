@@ -19,7 +19,8 @@ After the initial code is all brought over here's the plan for transforming the 
 
 **Short(ish) term plans**
 
-* Cleanup code and get rid of redundant or dead code.
+* Cleanup code and get rid of redundant or dead code. Document anything that needs it.
+* Build an installer using Squirrel so people can install and run the application with little effort (and keep it up to date).
 * Refactor the entire codebase, rename functions and variables (currently uses Camel case based on the original code, prefer to use Pascal case), and generally make it more aligned to C# rather than C++ naming standards.
 * Public/private fixups. Internal variables and public and most methods should be marked as private.
 * Splitting of the Micropolis "GOD" class. Current build uses a single class for everything, figure out what makes sense (for example put all traffic functions in a class called Traffic) and call everything from a Micropolis class that represents the core engine.
