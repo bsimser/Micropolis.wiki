@@ -2,13 +2,14 @@
 
 This page outlines the plan for development ideas for the main Micropolis codebase and lists features, resources, and changes that are in progress or planned.
 
-First order of business is to get all C++ code from the original MicropolisCore rewritten in C# and hooked up in Unity with the following features:
+First order of business is to get all C++ code from the original MicropolisCore rewritten in C# and hooked up in Unity (about 80% done) with the following features:
 * Basic display (using Unity's TileMap engine and built-in Sprites)
 * Ability to load a saved city (from the original "cities" folder)
 * Generate a random city
 * Navigate around the view with the mouse/keyboard (pan, zoom)
 
 **TODO**
+
 After the initial code is all brought over here's the plan for transforming the code into something more manageable. The original C++ code was good but a) lives in a single giant Micropolis class and b) has a lot of funky stuff that's C++ language specific. So now with a working version of the code time to get to work.
 
 * Review the C# code and fill in gaps from original TCL/Tk C code that were missing in the C++ code
