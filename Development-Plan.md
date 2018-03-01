@@ -20,13 +20,13 @@ After the initial code is all brought over here's the plan for transforming the 
 **Short(ish) term plans**
 
 * Cleanup code and get rid of redundant or dead code.
-* Rename functions and variables (currently uses Camel case based on the original code, prefer to use Pascal case)
+* Refactor the entire codebase, rename functions and variables (currently uses Camel case based on the original code, prefer to use Pascal case), and generally make it more aligned to C# rather than C++ naming standards.
 * Public/private fixups. Internal variables and public and most methods should be marked as private.
 * Splitting of the Micropolis "GOD" class. Current build uses a single class for everything, figure out what makes sense (for example put all traffic functions in a class called Traffic) and call everything from a Micropolis class that represents the core engine.
 
 **Long term plan for Micropolis Unity**
 
-* Get rid of all those damn SHORTS! This is 2018, change everything to an int (and maybe a long if really needed) and get rid of all the damn casts in the code. They're just plain ugly.
+* Get rid of all those damn SHORTS! This is 2018, change everything to an int (and maybe a long if really needed) and get rid of all the damn casts in the code. They're just plain ugly and lead to a lot of really ugly code right now.
 * Internationalization (look for volunteers to do translations)
 * Extended graphics packs (go beyond the original set offered)
 * Documentation and ideas (full documentation on building, modifying, and using the system) based on the following:
