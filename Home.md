@@ -4,7 +4,7 @@ Micropolis is a ground-up C# rewrite of the MicropolisCore system using the Unit
 
 * [[Roadmap|RoadMap]]
 * [[Source Code Description]]
-* [[Inside the Simulator|Simulator]]
+* [[Inside the Simulator]]
 * [[Plan for development|ThePlan]]
 * [[History Of Cities And City Planning|History]]
 * [[Bibliography]]
