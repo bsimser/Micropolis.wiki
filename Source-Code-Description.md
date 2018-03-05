@@ -1,4 +1,6 @@
-This page describes the organization of the source code in Micropolis Unity. All code can be found in the Unity project under Assets/Micropolis/Scripts. There are three root folders that make up Micropolis.
+This page describes the organization of the source code in Micropolis Unity. All code can be found in the Unity project under Assets/Micropolis/Scripts. 
+
+There are three root folders that make up the source code for Micropolis.
 
 ## MicropolisCore
 
