@@ -18,7 +18,7 @@ Micropolis includes goal-centered, timed scenarios that could be won or lost dep
 
 ## Tilesets
 
-Micropolis uses a fixed tileset to display grass, water, roads, zones, buildings, traffic, fires, and any other tile you see on the map (excluding sprites like planes). These 960 tiles can be swapped out as desired. The original Micropolis system included the graphics from the X11 version. This version restores the original tileset graphics that were available with SimCity. These include the following graphics that can be switched by the player at any time:
+Micropolis uses a fixed tileset to display grass, water, roads, zones, buildings, traffic, fires, and any other tile you see on the map (excluding sprites like planes). These 960 tiles can be swapped out as desired to give the city a different look and feel. The original Micropolis system included the graphics from the X11 version. This version restores the original tileset graphics that were available with SimCity. These include the following graphics that can be switched by the player at any time:
 * Ancient Asia
 * Classic (DOS)
 * Classic (Windows)
