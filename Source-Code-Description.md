@@ -12,4 +12,8 @@ This folder contains the MicropolisUnityEngine which inherits from the Micropoli
 
 ## MicropolisGame
 
-This folder contains the Unity game elements that interact with the UI, input, sound, and end users directly. This folder is the only one that contains classes inheriting from the Unity Engine MonoBehavior class and are attached to GameObjects in the game scene.
+This folder contains the Unity game elements that interact with the UI, input, sound, and end users directly. This folder is the only one that contains classes inheriting from the Unity Engine MonoBehavior class and are attached to GameObjects in the game scene. Some of the core classes in this namespace are:
+* GameManager - main driver for the game interface and links other managers together
+* UiManager - interface between the Micropolis engine and the Unity UI elements in the scene
+* SoundManager - receives messages from the Micropolis engine to play sounds and music
+* TileManager - responsible for the main display of Unity Tile objects on a TileMap in the scene
