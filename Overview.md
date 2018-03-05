@@ -16,3 +16,16 @@ Micropolis ships with a collection of pre-built city save files that can be load
 
 Micropolis includes goal-centered, timed scenarios that could be won or lost depending on the performance of the player. Most scenarios either take place in a fictional timeline or have a city under siege by a fictional disaster, a handful of available scenarios are based on actual historical events.
 
+## Tilesets
+
+The original Micropolis system included the graphics from the X11 version of the orignal product. This version restores the original tileset graphics that were available with SimCity. These include the following graphics that can be switched by the player at any time:
+* Ancient Asia
+* Classic (DOS)
+* Classic (Windows)
+* Future Europe
+* Future USA
+* Medieval Times
+* Moon Colony
+* Wild West
+* X11
+
