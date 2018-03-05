@@ -2,22 +2,24 @@
 
 This page outlines the plan for development ideas for the main Micropolis codebase and lists features, resources, and changes that are in progress or planned.
 
-First order of business is to get all C++ code from the original MicropolisCore rewritten in C# and hooked up in Unity (about 80% done) with the following features:
-* Basic display (using Unity's TileMap engine, Unity Sprites, and the original graphics)
-* Ability to load a saved city (from the original "cities" folder)
+First order of business is to get all C++ code from the original MicropolisCore rewritten in C# and hooked up in Unity (about 90% done) with the following features:
+* ~~Basic display (using Unity's TileMap engine, Unity Sprites, and the original graphics)~~
+* ~~Ability to load a saved city (from the original "cities" folder)~~
 * Ability to load a scenario (Tokyo, Hamburg, Detroit, etc.)
-* Generate a random city and save it
-* Navigate around the view with the mouse/keyboard (pan, zoom)
+* ~~Generate a random city~~
+* Save a city for later loading
+* ~~Navigate around the view with the mouse/keyboard~~
+* Animated tiles (using the original animation tables from the game)
+* Sprites (Planes, trains, and automobiles and monsters oh my!)
 
 **TODO**
 
-After the initial code is all brought over here's the plan for transforming the code into something more manageable. The original C++ code was good but a) lives in a single giant Micropolis class and b) has a lot of funky stuff that's C++ language specific. So now with a working version of the code time to get to work.
+After the initial code is all brought over here's the plan for transforming the code into something more manageable. The original C++ code was good but a) lives in a single giant Micropolis class and b) has a lot of funky stuff that's C++ language specific (like defines, macros, pointers and memory allocation, etc.). So now with a working version of the code, it's time to get to work.
 
-* Animated tiles (using the original animation tables from the game)
-* Review the C# code and fill in gaps from original TCL/Tk C code that were missing in the C++ code
-* Create a better UI in Unity (look at SimCity 4/5, City:Skylines, etc. for inspiration)
+* Review the C# code and fill in gaps from original TCL/Tk C code that were missing in the C++ code (or unexplained or changed)
+* Create a better user interface using the Unity UI controls (look at SimCity 4/5, City:Skylines, etc. for inspiration)
 * Add Pie menus for build tools (see https://www.youtube.com/watch?v=WzQdc2rAdZc)
-* Startup scene (or panel) for choosing scenario, loading old city, or generating city (same as the Micropolis X11 splash window)
+* Startup scene (or panel) for choosing scenario, loading old city, or generating city (same as the Micropolis X11 splash window but done in Unity UI)
 
 **Short(ish) term plans**
 
@@ -42,9 +44,10 @@ After the initial code is all brought over here's the plan for transforming the 
   * https://github.com/SimHacker/micropolis/blob/wiki/Assets.md
 * Multiplayer (sharing cities, being able to build with friends, etc.)
 * Extended features like universities, college, research trees (to unlock other new building types), etc.
-* Public scoreboards and achievements
+* New disasters (zombie attack, meteor crash, etc.)
 
 **Crazy (but cool?) ideas**
 
 * Allow players to use the bulldozer tool to drive around the map, crushing things in your path!
 * Programmable interface (via C#) to build your own bots that can create, populate, run, or destroy cities (like the old 'C' robots where they could battle each other). Best bot wins.
+* Public scoreboards and achievements for best cities, fastest builds, longest runs, etc.
