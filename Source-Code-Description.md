@@ -8,7 +8,7 @@ This contains the C# rewrite of the original C++ classes in Micropolis. It holds
 
 ## MicropolisEngine
 
-This folder contains the MicropolisUnityEngine which inherits from the MicropolisGenericEngine which inherits from the main Micropolis class (in MicropolisCore). This mirrors the original MicropolisGtkEngine classes in the source release for Micropolis and contains generic functions that would be accessed through the MicropolisGame classes. Currently they hold things like game messages and notifications. We'll probably fold these down or get rid of them entirely.
+This folder contains the MicropolisUnityEngine which inherits from the MicropolisGenericEngine which inherits from the main Micropolis class (in MicropolisCore). This mirrors the original MicropolisGtkEngine classes in the source release for Micropolis and contains generic functions that would be accessed through the MicropolisGame classes. Currently they hold things like game messages and notifications. We'll probably fold these down into a single class or get rid of them entirely, moving functionality into the MicropolisGame namespace.
 
 ## MicropolisGame
 
