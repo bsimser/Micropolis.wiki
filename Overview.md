@@ -8,6 +8,10 @@ When playing Micropolis with a randomly generated terrain, there are no specific
 
 Once able to construct buildings in a particular area, the tiny Sims may choose to construct and upgrade houses, apartment blocks, light or heavy industrial buildings, commercial buildings, hospitals, churches, and other structures. The Sims make these choices based on such factors as traffic levels, adequate electrical power, crime levels, and proximity to other types of buildings—for example, residential areas next to a power plan will seldom appreciate to the highest grade of housing.
 
+## Pre-Built Cities
+
+Micropolis ships with a collection of pre-built city save files that can be loaded at startup. These cities come in various states of advancement and provide a jumping point to getting started in a city without building everything from scratch.
+
 ## Scenarios
 
 Micropolis includes goal-centered, timed scenarios that could be won or lost depending on the performance of the player. Most scenarios either take place in a fictional timeline or have a city under siege by a fictional disaster, a handful of available scenarios are based on actual historical events.
