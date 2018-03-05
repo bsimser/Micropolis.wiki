@@ -4,7 +4,7 @@ There are three root folders that make up the source code for Micropolis.
 
 ## MicropolisCore
 
-This contains the C# rewrite of the original C++ classes in Micropolis. It holds all of the game logic but none of the UI or system specific functions. There are no references to the Unity Engine in here. Messages are passed to the MicropolisEngine classes via C# delegates and events (formerly the generic callback system in the Python code).
+This contains the C# rewrite of the original C++ classes in Micropolis. It holds all of the game logic but none of the UI or system specific functions. There are no references to the Unity Engine in here. Messages are passed to the MicropolisEngine classes via C# delegates and events (formerly the generic callback system in the Python code). If you make any changes in here as to how the simulator works, fundamentally, then you should update the [[Inside the Simulator]] page (to keep things in sync).
 
 ## MicropolisEngine
 
