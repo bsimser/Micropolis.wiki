@@ -6,7 +6,7 @@ Micropolis is a ground-up C# rewrite of the MicropolisCore system using the Unit
 * [[Plan for development|Development Plan]]
 * [[Source Code Description]]
 * [[Inside the Simulator]]
-* [[History Of Cities And City Planning|History]]
+* [[History Of Cities And City Planning]]
 * [[Bibliography]]
 * [[Credits]]
 
