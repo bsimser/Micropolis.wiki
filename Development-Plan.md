@@ -2,7 +2,7 @@
 
 This page outlines the plan for development ideas for the main Micropolis codebase and lists features, resources, and changes that are in progress or planned.
 
-First order of business is to get all C++ code from the original MicropolisCore rewritten in C# and hooked up in Unity (about 90% done) with the following features:
+First order of business is to get all C++ code from the original MicropolisCore rewritten in C# and hooked up in Unity (about 90% done) with the following core features:
 * ~~Basic display (using Unity's TileMap engine, Unity Sprites, and the original graphics)~~
 * ~~Ability to load a saved city (from the original "cities" folder)~~
 * Ability to load a scenario (Tokyo, Hamburg, Detroit, etc.)
@@ -17,9 +17,11 @@ First order of business is to get all C++ code from the original MicropolisCore 
 After the initial code is all brought over here's the plan for transforming the code into something more manageable. The original C++ code was good but a) lives in a single giant Micropolis class and b) has a lot of funky stuff that's C++ language specific (like defines, macros, pointers and memory allocation, etc.). So now with a working version of the code, it's time to get to work.
 
 * Review the C# code and fill in gaps from original TCL/Tk C code that were missing in the C++ code (or unexplained or changed)
-* Create a better user interface using the Unity UI controls (look at SimCity 4/5, City:Skylines, etc. for inspiration)
+* Create a playable user interface using the Unity UI controls (look at SimCity 4/5, City:Skylines, etc. for inspiration)
 * Add Pie menus for build tools (see https://www.youtube.com/watch?v=WzQdc2rAdZc)
-* Startup scene (or panel) for choosing scenario, loading old city, or generating city (same as the Micropolis X11 splash window but done in Unity UI)
+* Startup scene (or panel) for choosing scenario, loading old city, or generating city (similar to the Micropolis X11 splash window but done in Unity UI)
+
+At this point we'll have a 1.0 release (or a 0.1 release if you prefer) and be able to move onto fun stuff.
 
 **Short(ish) term plans**
 
