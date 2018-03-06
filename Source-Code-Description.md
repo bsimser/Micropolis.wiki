@@ -24,3 +24,10 @@ This folder contains the Unity game elements that interact with the UI, input, s
 * GameManager - main driver for the game interface and links other managers together
 * UIManager - interface between the Micropolis engine and the Unity UI elements in the scene
 * TileManager - responsible for the main display of Unity Tile objects on a TileMap in the scene
+* TileEngine - serves up a tile object based on a tile id from a cache or loads it from an asset resource (see Tilesets below under Resources).
+
+## Resources
+
+Unity allows you to load assets (prefab game objects, sprites, textures, sounds, etc.) at runtime through a call to Resources.Load functions. The assets actually live in resource files packaged with the application. Any folder in Unity named "Resources" will get picked up and packaged for use in your application. The Micropolis/Resources folder contains the following content:
+* Tiles - These are individual Tile assets that represent on of the 960 tiles in the game and used to display on the TileMap in the scene. A Tile contains information about the tile like it's position and a reference to a sprite (which can be changed).
+* Tilesets - This folder contains a folder for each graphical tileset to represent the visual sprite for the tile to display. Each folder contains a single file (tile.png) that contains the 960 images for each tile in the game. The TileEngine class uses a path to determine where to load the sprite from based on the current theme.
