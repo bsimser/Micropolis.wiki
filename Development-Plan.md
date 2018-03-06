@@ -9,7 +9,7 @@ First order of business is to get all C++ code from the original MicropolisCore 
 * ~~Generate a random city~~
 * Save a city for later loading
 * ~~Navigate around the view with the mouse/keyboard~~
-* Animated tiles (using the original animation tables from the game)
+* ~~Animated tiles (using the original animation tables from the game)~~
 * Sprites (Planes, trains, and automobiles and monsters oh my!)
 * Basic UI using Unity UI (text messages, debug, nothing fancy)
 
