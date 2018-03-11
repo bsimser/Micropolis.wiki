@@ -10,8 +10,8 @@ First order of business is to get all C++ code from the original MicropolisCore 
 * Save a city for later loading
 * ~~Navigate around the view with the keyboard (pan)~~
 * Navigate around the view with the mouse (pan)
-* Zoom in and out of the map with the keyboard
-* Zoom in and out of the map with the mouse
+* ~~Zoom in and out of the map with the keyboard~~
+* ~~Zoom in and out of the map with the mouse~~
 * ~~Animated tiles (using the original animation tables from the game)~~
 * Sprites (Planes, trains, and automobiles and monsters oh my!)
 * Basic UI using Unity UI (text messages, debug, nothing fancy)
