@@ -9,7 +9,7 @@ First order of business is to get all C++ code from the original MicropolisCore 
 * ~~Generate a random city~~
 * Save a city for later loading
 * ~~Navigate around the view with the keyboard (pan)~~
-* Navigate around the view with the mouse (pan)
+* ~~Navigate around the view with the mouse (pan)~~
 * ~~Zoom in and out of the map with the keyboard~~
 * ~~Zoom in and out of the map with the mouse~~
 * ~~Animated tiles (using the original animation tables from the game)~~
