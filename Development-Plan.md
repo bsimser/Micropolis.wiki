@@ -5,7 +5,9 @@ This page outlines the plan for development ideas for the main Micropolis codeba
 First order of business is to get all C++ code from the original MicropolisCore rewritten in C# and hooked up in Unity (about 90% done) with the following core features:
 * ~~Basic display (using Unity's TileMap engine, Unity Sprites, and the original graphics)~~
 * ~~Ability to load a saved city (from the original "cities" folder)~~
+* Ability to select a saved city to load
 * ~~Ability to load a scenario (Tokyo, Hamburg, Detroit, etc.)~~
+* Ability to select a scenario to load
 * ~~Generate a random city~~
 * Save a city for later loading
 * ~~Navigate around the view with the keyboard (pan)~~
@@ -14,7 +16,7 @@ First order of business is to get all C++ code from the original MicropolisCore 
 * ~~Zoom in and out of the map with the mouse~~
 * ~~Animated tiles (using the original animation tables from the game)~~
 * Sprites (Planes, trains, and automobiles and monsters oh my!)
-* Basic UI using Unity UI (text messages, debug, nothing fancy)
+* ~~Basic UI using Unity UI (text messages, debug, nothing fancy)~~
 * Loading of graphic tilesets (wild west, classic, etc.) from the original system
 
 **TODO**
