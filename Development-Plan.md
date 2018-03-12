@@ -41,7 +41,7 @@ These are plans to refactor the original codebase (now in C#) into something eas
 * Build an installer using [Squirrel](https://github.com/Squirrel/Squirrel.Windows) so people can install and run the application with little effort (and keep it up to date).
 * Refactor the entire codebase, rename functions and variables (currently uses Camel case based on the original code, prefer to use Pascal case), and generally make it more aligned to C# rather than C++ naming standards.
 * Public/private fixups. Internal variables and public and most methods should be marked as private (too much of the system is public right now and not needed).
-* Splitting of the Micropolis "GOD" class. Current build uses a single class for everything, figure out what makes sense (for example put all traffic functions in a class called Traffic) and call everything from a Micropolis class that represents the core engine.
+* Splitting of the Micropolis "GOD" class. Current build uses a single class for everything, figure out what makes sense (for example put all traffic functions in a class called Traffic) and call everything from a Micropolis class that represents the core engine. Not completely "object oriented" but the best we can do with the simulator code we have.
 
 **Long term plan for Micropolis Unity**
 
