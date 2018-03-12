@@ -37,6 +37,7 @@ At this point we'll have a 1.0 release (or a 0.1 release if you prefer) and be a
 These are plans to refactor the original codebase (now in C#) into something easier and more .NET like. Not a lot of functional changes as the system should be, at this point, a functional game. This is more technical cleanup and paying down whatever technical debt that was incurred as a result of moving from C++ to C#. This work should be completed within 3 months.
 
 * Cleanup code, get rid of redundant or dead (unused) code. Document anything that needs it.
+* Setup a new website (probably using github pages?) to offer up documentation and a place for the installer to run from.
 * Build an installer using [Squirrel](https://github.com/Squirrel/Squirrel.Windows) so people can install and run the application with little effort (and keep it up to date).
 * Refactor the entire codebase, rename functions and variables (currently uses Camel case based on the original code, prefer to use Pascal case), and generally make it more aligned to C# rather than C++ naming standards.
 * Public/private fixups. Internal variables and public and most methods should be marked as private (too much of the system is public right now and not needed).
