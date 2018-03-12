@@ -15,6 +15,7 @@ First order of business is to get all C++ code from the original MicropolisCore 
 * ~~Animated tiles (using the original animation tables from the game)~~
 * Sprites (Planes, trains, and automobiles and monsters oh my!)
 * Basic UI using Unity UI (text messages, debug, nothing fancy)
+* Loading of graphic tilesets (wild west, classic, etc.) from the original system
 
 **TODO**
 
