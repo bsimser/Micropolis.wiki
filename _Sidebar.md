@@ -1,7 +1,7 @@
 * [[Home]]
 * [[Overview]]
 * [[Roadmap]]
-* [[Plan for development|Development Plan]]
+* [[Development Plan]]
 * [[Source Code Description]]
 * [[Inside the Simulator]]
 * [[History Of Cities And City Planning]]
