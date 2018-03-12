@@ -26,7 +26,7 @@ After the initial code is all brought over here's the plan for transforming the 
 
 * Review the C# code and fill in gaps from original TCL/Tk C code that were missing in the C++ code (or unexplained or changed)
 * Create a playable user interface using the Unity UI controls (look at SimCity 4/5, City:Skylines, etc. for inspiration)
-* Add Pie menus for build tools (see https://www.youtube.com/watch?v=WzQdc2rAdZc)
+* Add Pie menus for build tools (see https://www.youtube.com/watch?v=WzQdc2rAdZc) and hook build tools up to be functional
 * Startup scene (or panel) for choosing scenario, loading old city, or generating city (similar to the Micropolis X11 splash window but done in Unity UI)
 
 At this point we'll have a 1.0 release (or a 0.1 release if you prefer) and be able to move onto fun stuff.
