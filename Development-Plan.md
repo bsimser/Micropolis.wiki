@@ -8,7 +8,7 @@ First order of business is to get all C++ code from the original MicropolisCore 
 - [x] Ability to load a saved city (from the original "cities" folder)
 - [x] Ability to select a saved city to load
 - [x] Ability to load a scenario (Tokyo, Hamburg, Detroit, etc.)
-- [ ] Ability to select a scenario to load
+- [x] Ability to select a scenario to load
 - [x] Generate a random city
 - [ ] Save a city for later loading
 - [x] Navigate around the view with the keyboard (pan)
